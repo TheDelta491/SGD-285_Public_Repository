@@ -1,0 +1,11 @@
+Model Information:
+* title:	SD Card 1:1 Realistic
+* source:	https://sketchfab.com/3d-models/sd-card-11-realistic-4b3dda4a861646f1a0c00347574957e7
+* author:	SolverData (https://sketchfab.com/SolverData)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "SD Card 1:1 Realistic" (https://sketchfab.com/3d-models/sd-card-11-realistic-4b3dda4a861646f1a0c00347574957e7) by SolverData (https://sketchfab.com/SolverData) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
